@@ -17,7 +17,7 @@ body {
     font-size: 1.125rem;
     color: var(--gray700);
     line-height: 1.6;
-    background-image: url("images/bg-header-desktop.png");
+    background-image: url("bg-header-desktop.png");
     background-repeat: no-repeat;
     background-position: top center;
     background-size: 100% 22.6875rem;
@@ -311,7 +311,7 @@ footer nav a {
 
 @media (max-width: 47.9375rem) {
     body {
-        background-image: url("images/bg-header-mobile.png");
+        background-image: url("bg-header-mobile.png");
         background-size: 100% 22.6875rem;
         font-size: 1rem;
     }
