@@ -362,6 +362,7 @@ footer nav a {
 
     .section-1 {
         padding: 0 2rem;
+        margin-block-start:3rem;
     }
 
     .section-1>p {
@@ -398,6 +399,7 @@ footer nav a {
 
     .section-2 {
         padding: 5rem 2rem 0;
+        margin-block-start:5rem;
     }
 
     .section-2 p {
